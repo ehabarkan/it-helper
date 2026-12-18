@@ -1,7 +1,7 @@
 # IT Helper by Techvers
 
-**⬇️ [Download ITHelper.bat (latest version)](https://github.com/ehabarkan/it-helper/releases/latest/download/ITHelper.bat)**
-&nbsp;·&nbsp; **⬇️ [تحميل ITHelper.bat (آخر إصدار)](https://github.com/ehabarkan/it-helper/releases/latest/download/ITHelper.bat)**
+**⬇️ [Download IT.Helper.bat (latest version)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)**
+&nbsp;·&nbsp; **⬇️ [تحميل IT.Helper.bat (آخر إصدار)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)**
 &nbsp;·&nbsp; [All releases / كل الإصدارات](https://github.com/ehabarkan/it-helper/releases)
 
 A helpdesk toolkit for Windows 10 and 11 with a simple graphical interface in **English and Arabic**.
@@ -16,12 +16,12 @@ software installs, security, remote desktop, backups, hardware checks and report
 
 ## Download and run / التحميل والتشغيل
 
-1. Download **[ITHelper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/ITHelper.bat)** from the latest release (it downloads directly).
+1. Download **[IT.Helper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)** from the latest release (it downloads directly).
 2. Double-click it and accept the Administrator prompt.
 
 No installation is needed. It works on any Windows 10 / 11 PC, so you can carry it on a USB stick.
 
-1. حمّل الملف **[ITHelper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/ITHelper.bat)** من آخر إصدار (ينزل مباشرة).
+1. حمّل الملف **[IT.Helper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)** من آخر إصدار (ينزل مباشرة).
 2. افتحه بدبل كليك ووافق على طلب صلاحيات المسؤول.
 
 لا يحتاج تثبيت، ويعمل على أي جهاز ويندوز 10 أو 11، فتستطيع حمله على فلاشة.
