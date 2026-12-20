@@ -1,5 +1,5 @@
 ﻿<#
-    IT Helper by Techvers v5.0 - GUI Edition
+    IT Helper by Techvers v5.1 - GUI Edition
     PowerShell + WPF. Start it with IT.Helper.exe (asks for Administrator rights).
     -SelfTest builds every page without showing the window or running any tool.
 #>
@@ -7,7 +7,7 @@ param(
     [switch]$SelfTest
 )
 
-$AppVersion = '5.0'
+$AppVersion = '5.1'
 
 # ==========================================================
 #  RUN AS ADMINISTRATOR
