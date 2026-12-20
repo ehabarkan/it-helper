@@ -264,14 +264,14 @@ function Stop-CurrentTask {
 #  STYLES (shared by the main window and dialogs)
 # ==========================================================
 $StylesXaml = @'
-<SolidColorBrush x:Key="Accent" Color="#22B8E6"/>
-<SolidColorBrush x:Key="Card" Color="#1A1E2A"/>
-<SolidColorBrush x:Key="CardHover" Color="#222838"/>
-<SolidColorBrush x:Key="Line" Color="#2A3042"/>
-<SolidColorBrush x:Key="Muted" Color="#8A92A6"/>
+<SolidColorBrush x:Key="Accent" Color="#1769E0"/>
+<SolidColorBrush x:Key="Card" Color="#FFFFFF"/>
+<SolidColorBrush x:Key="CardHover" Color="#E6F0FC"/>
+<SolidColorBrush x:Key="Line" Color="#D5E2F3"/>
+<SolidColorBrush x:Key="Muted" Color="#5B6B85"/>
 
 <Style x:Key="CardBtn" TargetType="Button">
-  <Setter Property="Foreground" Value="#E6E8EE"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
   <Setter Property="Background" Value="{StaticResource Card}"/>
   <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
   <Setter Property="Width" Value="232"/>
@@ -287,7 +287,7 @@ $StylesXaml = @'
         </Border>
         <ControlTemplate.Triggers>
           <Trigger Property="Tag" Value="danger">
-            <Setter TargetName="bd" Property="BorderBrush" Value="#5B2730"/>
+            <Setter TargetName="bd" Property="BorderBrush" Value="#F5C2C2"/>
           </Trigger>
           <Trigger Property="IsMouseOver" Value="True">
             <Setter TargetName="bd" Property="Background" Value="{StaticResource CardHover}"/>
@@ -298,7 +298,7 @@ $StylesXaml = @'
               <Condition Property="IsMouseOver" Value="True"/>
               <Condition Property="Tag" Value="danger"/>
             </MultiTrigger.Conditions>
-            <Setter TargetName="bd" Property="BorderBrush" Value="#F87171"/>
+            <Setter TargetName="bd" Property="BorderBrush" Value="#DC2626"/>
           </MultiTrigger>
           <Trigger Property="IsPressed" Value="True">
             <Setter TargetName="bd" Property="Opacity" Value="0.8"/>
@@ -310,8 +310,8 @@ $StylesXaml = @'
 </Style>
 
 <Style x:Key="FlatBtn" TargetType="Button">
-  <Setter Property="Foreground" Value="#E6E8EE"/>
-  <Setter Property="Background" Value="#232838"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
+  <Setter Property="Background" Value="#E6F0FC"/>
   <Setter Property="Padding" Value="16,8"/>
   <Setter Property="Cursor" Value="Hand"/>
   <Setter Property="Template">
@@ -330,8 +330,8 @@ $StylesXaml = @'
   </Setter>
 </Style>
 <Style x:Key="AccentBtn" TargetType="Button" BasedOn="{StaticResource FlatBtn}">
-  <Setter Property="Background" Value="#22B8E6"/>
-  <Setter Property="Foreground" Value="#06121A"/>
+  <Setter Property="Background" Value="#1769E0"/>
+  <Setter Property="Foreground" Value="#FFFFFF"/>
   <Setter Property="FontWeight" Value="SemiBold"/>
 </Style>
 <Style x:Key="SmallBtn" TargetType="Button" BasedOn="{StaticResource FlatBtn}">
@@ -339,11 +339,12 @@ $StylesXaml = @'
   <Setter Property="FontSize" Value="12"/>
 </Style>
 <Style x:Key="DangerSmallBtn" TargetType="Button" BasedOn="{StaticResource SmallBtn}">
-  <Setter Property="Background" Value="#7F1D1D"/>
+  <Setter Property="Background" Value="#DC2626"/>
+  <Setter Property="Foreground" Value="#FFFFFF"/>
 </Style>
 
 <Style x:Key="NavBtn" TargetType="RadioButton">
-  <Setter Property="Foreground" Value="#B8BDC9"/>
+  <Setter Property="Foreground" Value="#C9D6EA"/>
   <Setter Property="Margin" Value="10,2"/>
   <Setter Property="Cursor" Value="Hand"/>
   <Setter Property="Template">
@@ -353,9 +354,9 @@ $StylesXaml = @'
           <ContentPresenter/>
         </Border>
         <ControlTemplate.Triggers>
-          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bd" Property="Background" Value="#1A1E2A"/></Trigger>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bd" Property="Background" Value="#17305A"/></Trigger>
           <Trigger Property="IsChecked" Value="True">
-            <Setter TargetName="bd" Property="Background" Value="#1D3346"/>
+            <Setter TargetName="bd" Property="Background" Value="#1769E0"/>
             <Setter Property="Foreground" Value="#FFFFFF"/>
           </Trigger>
         </ControlTemplate.Triggers>
@@ -365,26 +366,26 @@ $StylesXaml = @'
 </Style>
 
 <Style TargetType="TextBox">
-  <Setter Property="Background" Value="#12151E"/>
-  <Setter Property="Foreground" Value="#E6E8EE"/>
+  <Setter Property="Background" Value="#FFFFFF"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
   <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
-  <Setter Property="CaretBrush" Value="#FFFFFF"/>
+  <Setter Property="CaretBrush" Value="#0E2240"/>
   <Setter Property="Padding" Value="8,6"/>
 </Style>
 <Style TargetType="PasswordBox">
-  <Setter Property="Background" Value="#12151E"/>
-  <Setter Property="Foreground" Value="#E6E8EE"/>
+  <Setter Property="Background" Value="#FFFFFF"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
   <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
-  <Setter Property="CaretBrush" Value="#FFFFFF"/>
+  <Setter Property="CaretBrush" Value="#0E2240"/>
   <Setter Property="Padding" Value="8,6"/>
 </Style>
 <Style TargetType="CheckBox">
-  <Setter Property="Foreground" Value="#E6E8EE"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
   <Setter Property="Margin" Value="0,5"/>
 </Style>
 <Style TargetType="ListBox">
-  <Setter Property="Background" Value="#12151E"/>
-  <Setter Property="Foreground" Value="#E6E8EE"/>
+  <Setter Property="Background" Value="#FFFFFF"/>
+  <Setter Property="Foreground" Value="#0E2240"/>
   <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
 </Style>
 '@
@@ -410,7 +411,7 @@ function Br([string]$Hex) {
 # ==========================================================
 $MainXaml = @"
 <Window $NS Title="IT Helper by Techvers v$AppVersion" Width="1220" Height="800" MinWidth="980" MinHeight="640"
-        WindowStartupLocation="CenterScreen" Background="#11131A" Foreground="#E6E8EE"
+        WindowStartupLocation="CenterScreen" Background="#F4F8FD" Foreground="#0E2240"
         FontFamily="Segoe UI" FontSize="13" UseLayoutRounding="True">
   <Window.Resources>$StylesXaml</Window.Resources>
   <Grid>
@@ -419,11 +420,16 @@ $MainXaml = @"
       <ColumnDefinition Width="*"/>
     </Grid.ColumnDefinitions>
 
-    <Border Grid.Column="0" Background="#0C0E14" BorderBrush="#1E2230" BorderThickness="0,0,1,0">
+    <Border Grid.Column="0" Background="#0E2240" BorderBrush="#0E2240" BorderThickness="0,0,1,0">
       <DockPanel>
         <StackPanel DockPanel.Dock="Top" Margin="22,22,20,18">
-          <TextBlock Text="IT Helper" FontSize="24" FontWeight="Bold" Foreground="{StaticResource Accent}"/>
-          <TextBlock Text="by Techvers  ·  v$AppVersion" FontSize="12" Foreground="#7C8396" Margin="1,2,0,0"/>
+          <StackPanel Orientation="Horizontal">
+            <Image x:Name="LogoImg" Width="44" Height="44" Margin="0,0,12,0" VerticalAlignment="Center"/>
+            <StackPanel VerticalAlignment="Center">
+              <TextBlock Text="IT Helper" FontSize="22" FontWeight="Bold" Foreground="#FFFFFF"/>
+              <TextBlock Text="by Techvers  ·  v$AppVersion" FontSize="12" Foreground="#FF8A1F" Margin="1,1,0,0"/>
+            </StackPanel>
+          </StackPanel>
         </StackPanel>
         <StackPanel DockPanel.Dock="Bottom" Margin="14,10,14,16">
           <Button x:Name="LangBtn" Style="{StaticResource FlatBtn}" HorizontalAlignment="Stretch"/>
@@ -451,11 +457,11 @@ $MainXaml = @"
         </Grid.ColumnDefinitions>
         <StackPanel Margin="0,0,16,0">
           <TextBlock x:Name="PageTitle" FontSize="22" FontWeight="SemiBold"/>
-          <TextBlock x:Name="PageSub" Foreground="#8A92A6" Margin="0,3,0,0" TextWrapping="Wrap"/>
+          <TextBlock x:Name="PageSub" Foreground="#5B6B85" Margin="0,3,0,0" TextWrapping="Wrap"/>
         </StackPanel>
         <Grid Grid.Column="1" VerticalAlignment="Center">
           <TextBox x:Name="SearchBox" Height="36" VerticalContentAlignment="Center" Padding="10,0"/>
-          <TextBlock x:Name="SearchHint" IsHitTestVisible="False" Margin="13,0" VerticalAlignment="Center" Foreground="#6B7285"/>
+          <TextBlock x:Name="SearchHint" IsHitTestVisible="False" Margin="13,0" VerticalAlignment="Center" Foreground="#8494AD"/>
         </Grid>
       </Grid>
 
@@ -463,30 +469,30 @@ $MainXaml = @"
         <StackPanel x:Name="ContentPanel"/>
       </ScrollViewer>
 
-      <GridSplitter Grid.Row="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="#1A1D27" ResizeDirection="Rows"/>
+      <GridSplitter Grid.Row="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="#D5E2F3" ResizeDirection="Rows"/>
 
-      <Border Grid.Row="3" Background="#0A0C11">
+      <Border Grid.Row="3" Background="#0E2240">
         <DockPanel>
           <DockPanel DockPanel.Dock="Top" Margin="16,8,12,6">
-            <TextBlock x:Name="OutTitle" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="#8A92A6"/>
+            <TextBlock x:Name="OutTitle" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="#9FB3D1"/>
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
               <Button x:Name="CopyBtn" Style="{StaticResource SmallBtn}"/>
               <Button x:Name="SaveBtn" Style="{StaticResource SmallBtn}" Margin="6,0,0,0"/>
               <Button x:Name="ClearBtn" Style="{StaticResource SmallBtn}" Margin="6,0,0,0"/>
             </StackPanel>
           </DockPanel>
-          <RichTextBox x:Name="OutBox" IsReadOnly="True" Background="#0A0C11" Foreground="#C9CED8" BorderThickness="0"
+          <RichTextBox x:Name="OutBox" IsReadOnly="True" Background="#0E2240" Foreground="#DCE6F5" BorderThickness="0"
                        FontFamily="Consolas, Segoe UI" FontSize="12.5" Padding="12,0,12,8" FlowDirection="LeftToRight"
                        VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"/>
         </DockPanel>
       </Border>
 
-      <Border Grid.Row="4" Background="#0C0E14" BorderBrush="#1E2230" BorderThickness="0,1,0,0" Padding="16,6">
+      <Border Grid.Row="4" Background="#FFFFFF" BorderBrush="#D5E2F3" BorderThickness="0,1,0,0" Padding="16,6">
         <DockPanel>
           <Button x:Name="StopBtn" DockPanel.Dock="Right" Style="{StaticResource DangerSmallBtn}" Visibility="Collapsed"/>
           <ProgressBar x:Name="BusyBar" DockPanel.Dock="Right" Width="140" Height="4" IsIndeterminate="True" Margin="12,0"
-                       Visibility="Collapsed" Foreground="#22B8E6" Background="#1A1D27" BorderThickness="0"/>
-          <TextBlock x:Name="StatusTxt" VerticalAlignment="Center" Foreground="#8A92A6"/>
+                       Visibility="Collapsed" Foreground="#FF8A1F" Background="#E6F0FC" BorderThickness="0"/>
+          <TextBlock x:Name="StatusTxt" VerticalAlignment="Center" Foreground="#5B6B85"/>
         </DockPanel>
       </Border>
     </Grid>
@@ -501,11 +507,11 @@ function Add-OutLine([string]$Text) {
     $p = New-Object System.Windows.Documents.Paragraph
     $p.Margin = '0'
     $r = New-Object System.Windows.Documents.Run ($Text)
-    $color = '#C9CED8'
+    $color = '#DCE6F5'
     if     ($Text -match '^\s*\[(OK|ONLINE|ADDED)\]')       { $color = '#4ADE80' }
     elseif ($Text -match '^\s*\[(ERROR|FAIL)')              { $color = '#F87171' }
     elseif ($Text -match '^\s*\[(WARN|EXISTS)')             { $color = '#FBBF24' }
-    elseif ($Text -match '^>> ')                            { $color = '#22B8E6'; $r.FontWeight = 'SemiBold' }
+    elseif ($Text -match '^>> ')                            { $color = '#FF8A1F'; $r.FontWeight = 'SemiBold' }
     elseif ($Text -match '^--- ')                           { $color = '#93C5FD' }
     $r.Foreground = Br $color
     [void]$p.Inlines.Add($r)
@@ -565,6 +571,329 @@ function Update-Jobs {
 }
 
 # ==========================================================
+#  LOGO (IT.Helper.ico, base64): window/taskbar icon and sidebar logo
+# ==========================================================
+$LogoIcoB64 = @'
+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
+BklEQVQDAHEMscAKQQi6AAAAAElFTkSuQmCC
+'@
+
+function Get-LogoFrames {
+    if (-not $script:LogoFrames) {
+        try {
+            $ms = New-Object System.IO.MemoryStream (,[Convert]::FromBase64String(($LogoIcoB64 -replace '\s', '')))
+            $dec = New-Object System.Windows.Media.Imaging.IconBitmapDecoder ($ms, [System.Windows.Media.Imaging.BitmapCreateOptions]::None, [System.Windows.Media.Imaging.BitmapCacheOption]::OnLoad)
+            $script:LogoFrames = @($dec.Frames | Sort-Object PixelWidth)
+        } catch { $script:LogoFrames = @() }
+    }
+    $script:LogoFrames
+}
+function Get-LogoIcon { $f = Get-LogoFrames; if ($f.Count) { $f[0] } }
+function Get-LogoImage([int]$MinSize = 128) {
+    $f = Get-LogoFrames
+    foreach ($x in $f) { if ($x.PixelWidth -ge $MinSize) { return $x } }
+    if ($f.Count) { $f[-1] }
+}
+
+# ==========================================================
 #  DIALOGS
 # ==========================================================
 function New-Dialog([string]$Title, [double]$Width = 460) {
@@ -574,12 +903,14 @@ function New-Dialog([string]$Title, [double]$Width = 460) {
     $d.SizeToContent = 'Height'
     $d.ResizeMode = 'NoResize'
     $d.ShowInTaskbar = $false
-    $d.Background = Br '#161922'
-    $d.Foreground = Br '#E6E8EE'
+    $d.Background = Br '#F4F8FD'
+    $d.Foreground = Br '#0E2240'
     $d.FontFamily = 'Segoe UI'
     $d.FontSize = 13
     $d.FlowDirection = Get-Flow
     $d.Resources = New-StyleDictionary
+    $ico = Get-LogoIcon
+    if ($ico) { $d.Icon = $ico }
     if ($script:Window -and $script:Window.IsVisible) { $d.Owner = $script:Window; $d.WindowStartupLocation = 'CenterOwner' }
     else { $d.WindowStartupLocation = 'CenterScreen' }
     $d
@@ -607,7 +938,7 @@ function New-DialogButtons($Dialog, [string]$OkText) {
     $row
 }
 
-function New-Text([string]$Text, [string]$Color = '#E6E8EE', [double]$Size = 13, [string]$Margin = '0') {
+function New-Text([string]$Text, [string]$Color = '#0E2240', [double]$Size = 13, [string]$Margin = '0') {
     $t = New-Object System.Windows.Controls.TextBlock
     $t.Text = $Text
     $t.Foreground = Br $Color
@@ -623,7 +954,7 @@ function Show-Form {
     $d = New-Dialog $Title
     $root = New-Object System.Windows.Controls.StackPanel
     $root.Margin = '22,18,22,18'
-    if ($Note) { [void]$root.Children.Add((New-Text $Note '#8A92A6' 12.5 '0,0,0,6')) }
+    if ($Note) { [void]$root.Children.Add((New-Text $Note '#5B6B85' 12.5 '0,0,0,6')) }
     $controls = [ordered]@{}
     $first = $null
     foreach ($f in $Fields) {
@@ -634,7 +965,7 @@ function Show-Form {
             $c.Content = $f.Label
             $c.IsChecked = [bool]$f.Default
         } else {
-            [void]$root.Children.Add((New-Text $f.Label '#B8BDC9' 12.5 '0,10,0,4'))
+            [void]$root.Children.Add((New-Text $f.Label '#33476A' 12.5 '0,10,0,4'))
             if ($type -eq 'password') {
                 $c = New-Object System.Windows.Controls.PasswordBox
             } else {
@@ -677,11 +1008,11 @@ function Show-Pick {
     $d = New-Dialog $Title 480
     $root = New-Object System.Windows.Controls.StackPanel
     $root.Margin = '22,18,22,18'
-    if ($Prompt) { [void]$root.Children.Add((New-Text $Prompt '#B8BDC9' 12.5 '0,0,0,8')) }
+    if ($Prompt) { [void]$root.Children.Add((New-Text $Prompt '#33476A' 12.5 '0,0,0,8')) }
     $box = New-Object System.Windows.Controls.TextBox
     [void]$root.Children.Add($box)
     $hint = $(if ($AllowType) { T 'Type to filter, or type a name that is not in the list.' 'اكتب للتصفية، أو اكتب اسمًا غير موجود في القائمة.' } else { T 'Type to filter the list.' 'اكتب لتصفية القائمة.' })
-    [void]$root.Children.Add((New-Text $hint '#6B7285' 11.5 '0,4,0,8'))
+    [void]$root.Children.Add((New-Text $hint '#8494AD' 11.5 '0,4,0,8'))
     $lb = New-Object System.Windows.Controls.ListBox
     $lb.Height = 260
     $lb.ItemsSource = $Items
@@ -1411,14 +1742,14 @@ $SoftwareActions = @(
 # Custom part of the Software page: checklist + install button
 $SoftwarePage = {
     $panel = New-Object System.Windows.Controls.Border
-    $panel.Background = Br '#161A24'
-    $panel.BorderBrush = Br '#2A3042'
+    $panel.Background = Br '#FFFFFF'
+    $panel.BorderBrush = Br '#D5E2F3'
     $panel.BorderThickness = '1'
     $panel.CornerRadius = '10'
     $panel.Padding = '18,14'
     $panel.Margin = '0,0,12,18'
     $sp = New-Object System.Windows.Controls.StackPanel
-    [void]$sp.Children.Add((New-Text (T 'Choose the programs to install (needs internet, uses winget):' 'اختر البرامج التي تريد تثبيتها (يحتاج إنترنت، يستعمل winget):') '#B8BDC9' 13 '0,0,0,10'))
+    [void]$sp.Children.Add((New-Text (T 'Choose the programs to install (needs internet, uses winget):' 'اختر البرامج التي تريد تثبيتها (يحتاج إنترنت، يستعمل winget):') '#33476A' 13 '0,0,0,10'))
     $wrap = New-Object System.Windows.Controls.WrapPanel
     $script:SoftwareChecks = @()
     foreach ($app in $SoftwareList) {
@@ -1428,7 +1759,7 @@ $SoftwarePage = {
         $sh = $script:SoftwareHelp[$app.Id]
         if ($sh) { Set-Tip $cb $app.Name (T $sh[0] $sh[1]) }
         $cb.Width = 230
-        $cb.Foreground = Br '#E6E8EE'
+        $cb.Foreground = Br '#0E2240'
         $cb.Margin = '0,4'
         [void]$wrap.Children.Add($cb)
         $script:SoftwareChecks += $cb
@@ -1760,7 +2091,7 @@ $ReportActions = @(
             $keys = 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*'
             $s['Installed programs'] = Get-ItemProperty $keys -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName } |
                 Select-Object DisplayName, DisplayVersion, Publisher | Sort-Object DisplayName -Unique | ConvertTo-Html -Fragment
-            $css = '<style>body{font-family:Segoe UI,Arial,sans-serif;margin:28px;color:#1f2937}h1{color:#0e7490;margin-bottom:2px}h2{color:#0e7490;border-bottom:2px solid #e5e7eb;padding-bottom:4px;margin-top:30px}table{border-collapse:collapse;font-size:13px}th,td{border:1px solid #d1d5db;padding:5px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}</style>'
+            $css = '<style>body{font-family:Segoe UI,Arial,sans-serif;margin:28px;color:#1f2937}h1{color:#0E2240;margin-bottom:2px}h2{color:#1769E0;border-bottom:2px solid #FF8A1F;padding-bottom:4px;margin-top:30px}table{border-collapse:collapse;font-size:13px}th,td{border:1px solid #d1d5db;padding:5px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}</style>'
             $body = @("<h1>Helpdesk Report - $pc</h1><p>Generated: $(Get-Date) by IT Helper by Techvers</p>")
             foreach ($k in $s.Keys) { $body += "<h2>$k</h2>"; $body += ($s[$k] -join "`n") }
             ConvertTo-Html -Head $css -Title "Helpdesk Report - $pc" -Body ($body -join "`n") | Out-File -FilePath $f -Encoding UTF8
@@ -1996,17 +2327,17 @@ function New-ActionCard($Action, [bool]$ShowCategory) {
     $ic.Text = $Action.Category.Glyph
     $ic.FontFamily = 'Segoe MDL2 Assets'
     $ic.FontSize = 18
-    $ic.Foreground = $(if ($Action.Danger) { Br '#F87171' } else { Br '#22B8E6' })
+    $ic.Foreground = $(if ($Action.Danger) { Br '#DC2626' } else { Br '#1769E0' })
     $ic.VerticalAlignment = 'Center'
     $ic.Margin = '0,0,12,0'
     [System.Windows.Controls.DockPanel]::SetDock($ic, 'Left')
     [void]$dp.Children.Add($ic)
     $sp = New-Object System.Windows.Controls.StackPanel
     $sp.VerticalAlignment = 'Center'
-    $t = New-Text (T $Action.En $Action.Ar) '#E6E8EE' 13.5
+    $t = New-Text (T $Action.En $Action.Ar) '#0E2240' 13.5
     $t.FontWeight = 'Medium'
     [void]$sp.Children.Add($t)
-    if ($ShowCategory) { [void]$sp.Children.Add((New-Text (T $Action.Category.En $Action.Category.Ar) '#8A92A6' 11 '0,2,0,0')) }
+    if ($ShowCategory) { [void]$sp.Children.Add((New-Text (T $Action.Category.En $Action.Category.Ar) '#5B6B85' 11 '0,2,0,0')) }
     [void]$dp.Children.Add($sp)
     $b.Content = $dp
     $b.Add_Click({ param($s, $e) Invoke-Action $s.DataContext })
@@ -2018,22 +2349,22 @@ function New-ActionCard($Action, [bool]$ShowCategory) {
 # Dark pop-up box with a title and a simple explanation, shown when the mouse is over an element
 function New-Tip([string]$Title, [string]$Body, [switch]$Danger) {
     $tt = New-Object System.Windows.Controls.ToolTip
-    $tt.Background = Br '#1F2433'
-    $tt.Foreground = Br '#E6E8EE'
-    $tt.BorderBrush = $(if ($Danger) { Br '#F87171' } else { Br '#22B8E6' })
+    $tt.Background = Br '#FFFFFF'
+    $tt.Foreground = Br '#0E2240'
+    $tt.BorderBrush = $(if ($Danger) { Br '#DC2626' } else { Br '#1769E0' })
     $tt.BorderThickness = '1'
     $tt.Padding = '12,9'
     $tt.FlowDirection = Get-Flow
     $sp = New-Object System.Windows.Controls.StackPanel
     $sp.MaxWidth = 330
     if ($Title) {
-        $t = New-Text $Title '#FFFFFF' 13 '0,0,0,4'
+        $t = New-Text $Title '#0E2240' 13 '0,0,0,4'
         $t.FontWeight = 'SemiBold'
         [void]$sp.Children.Add($t)
     }
-    [void]$sp.Children.Add((New-Text $Body '#C9CED8' 12.5))
+    [void]$sp.Children.Add((New-Text $Body '#33476A' 12.5))
     if ($Danger) {
-        [void]$sp.Children.Add((New-Text (T 'Careful: this one asks you to confirm first, because it can be hard to undo.' 'انتبه: هذه الأداة تطلب تأكيدًا أولًا، لأن التراجع عنها قد يكون صعبًا.') '#F87171' 12 '0,7,0,0'))
+        [void]$sp.Children.Add((New-Text (T 'Careful: this one asks you to confirm first, because it can be hard to undo.' 'انتبه: هذه الأداة تطلب تأكيدًا أولًا، لأن التراجع عنها قد يكون صعبًا.') '#DC2626' 12 '0,7,0,0'))
     }
     $tt.Content = $sp
     $tt
@@ -2047,7 +2378,7 @@ function Set-Tip($Element, [string]$Title, [string]$Body, [switch]$Danger) {
 }
 
 function New-SectionTitle([string]$Text) {
-    $t = New-Text $Text '#B8BDC9' 14 '0,6,0,12'
+    $t = New-Text $Text '#33476A' 14 '0,6,0,12'
     $t.FontWeight = 'SemiBold'
     $t
 }
@@ -2073,7 +2404,7 @@ function Show-Home {
     $wrap.Margin = '0,0,0,14'
     $d = $script:HomeData
     if (-not $d) {
-        [void]$wrap.Children.Add((New-Text (T 'Loading PC information...' 'جارٍ تحميل معلومات الجهاز...') '#8A92A6' 13 '0,0,0,12'))
+        [void]$wrap.Children.Add((New-Text (T 'Loading PC information...' 'جارٍ تحميل معلومات الجهاز...') '#5B6B85' 13 '0,0,0,12'))
         if (-not $script:HomeLoading) {
             $script:HomeLoading = $true
             Start-DataTask $script:HomeScript {
@@ -2088,21 +2419,21 @@ function Show-Home {
         $diskTxt = T ('{0:N0} GB free of {1:N0} GB' -f $d.DiskFree, $d.DiskTotal) ('{0:N0} جيجابايت متاح من {1:N0}' -f $d.DiskFree, $d.DiskTotal)
         $upTxt   = T ('{0} d  {1} h  {2} m' -f $d.UpD, $d.UpH, $d.UpM) ('{0} يوم  {1} ساعة  {2} دقيقة' -f $d.UpD, $d.UpH, $d.UpM)
         $domTxt  = $(if ($d.PartOfDomain) { (T 'Domain: ' 'دومين: ') + $d.Domain } else { (T 'Workgroup: ' 'مجموعة عمل: ') + $d.Domain })
-        $diskColor = $(if ($d.DiskTotal -gt 0 -and ($d.DiskFree / $d.DiskTotal) -lt 0.1) { '#FBBF24' } else { '#E6E8EE' })
-        $ramColor  = $(if ($d.RamUsed -ge 90) { '#FBBF24' } else { '#E6E8EE' })
+        $diskColor = $(if ($d.DiskTotal -gt 0 -and ($d.DiskFree / $d.DiskTotal) -lt 0.1) { '#D97706' } else { '#0E2240' })
+        $ramColor  = $(if ($d.RamUsed -ge 90) { '#D97706' } else { '#0E2240' })
         $cards = @(
-            @((T 'Computer name' 'اسم الجهاز'), $d.Computer, '#E6E8EE'),
-            @((T 'User' 'المستخدم'), $d.User, '#E6E8EE'),
-            @((T 'Windows' 'ويندوز'), $d.OS, '#E6E8EE'),
-            @((T 'Model' 'الطراز'), $d.Model, '#E6E8EE'),
-            @((T 'Serial number' 'الرقم التسلسلي'), $d.Serial, '#E6E8EE'),
-            @((T 'Processor' 'المعالج'), $d.CPU, '#E6E8EE'),
+            @((T 'Computer name' 'اسم الجهاز'), $d.Computer, '#0E2240'),
+            @((T 'User' 'المستخدم'), $d.User, '#0E2240'),
+            @((T 'Windows' 'ويندوز'), $d.OS, '#0E2240'),
+            @((T 'Model' 'الطراز'), $d.Model, '#0E2240'),
+            @((T 'Serial number' 'الرقم التسلسلي'), $d.Serial, '#0E2240'),
+            @((T 'Processor' 'المعالج'), $d.CPU, '#0E2240'),
             @((T 'Memory' 'الذاكرة'), $ramTxt, $ramColor),
             @((T 'System drive' 'قرص النظام'), $diskTxt, $diskColor),
-            @((T 'IP address' 'عنوان IP'), $d.IP, '#E6E8EE'),
-            @((T 'Gateway' 'البوابة'), $d.Gateway, '#E6E8EE'),
-            @((T 'Uptime' 'مدة التشغيل'), $upTxt, '#E6E8EE'),
-            @((T 'Network' 'الشبكة'), $domTxt, '#E6E8EE')
+            @((T 'IP address' 'عنوان IP'), $d.IP, '#0E2240'),
+            @((T 'Gateway' 'البوابة'), $d.Gateway, '#0E2240'),
+            @((T 'Uptime' 'مدة التشغيل'), $upTxt, '#0E2240'),
+            @((T 'Network' 'الشبكة'), $domTxt, '#0E2240')
         )
         foreach ($c in $cards) { [void]$wrap.Children.Add((New-InfoCard $c[0] $c[1] $c[2])) }
     }
@@ -2119,12 +2450,12 @@ function New-InfoCard([string]$Label, [string]$Value, [string]$Color) {
     $b.Width = 268
     $b.Margin = '0,0,12,12'
     $b.Padding = '14,10'
-    $b.Background = Br '#1A1E2A'
-    $b.BorderBrush = Br '#2A3042'
+    $b.Background = Br '#FFFFFF'
+    $b.BorderBrush = Br '#D5E2F3'
     $b.BorderThickness = '1'
     $b.CornerRadius = '10'
     $sp = New-Object System.Windows.Controls.StackPanel
-    [void]$sp.Children.Add((New-Text $Label '#8A92A6' 11.5))
+    [void]$sp.Children.Add((New-Text $Label '#5B6B85' 11.5))
     $v = New-Object System.Windows.Controls.TextBox
     $v.Text = $(if ($Value) { $Value } else { '-' })
     $v.IsReadOnly = $true
@@ -2150,7 +2481,7 @@ function Show-Search {
         (ConvertTo-SearchText $_.Category.En).Contains($nq) -or (ConvertTo-SearchText $_.Category.Ar).Contains($nq)
     })
     if (-not $hits) {
-        [void]$ContentPanel.Children.Add((New-Text (T 'No tools match your search.' 'لا توجد أدوات تطابق بحثك.') '#8A92A6' 14))
+        [void]$ContentPanel.Children.Add((New-Text (T 'No tools match your search.' 'لا توجد أدوات تطابق بحثك.') '#5B6B85' 14))
         return
     }
     $wrap = New-Object System.Windows.Controls.WrapPanel
@@ -2229,7 +2560,7 @@ function Set-Language([string]$L) {
     $OutBox.FlowDirection = 'LeftToRight'
     $LangBtn.Content = $(if ($L -eq 'ar') { 'English' } else { 'العربية' })
     $AdminTxt.Text = $(if ($IsAdmin) { '● ' + (T 'Running as Administrator' 'يعمل بصلاحيات المسؤول') } else { '● ' + (T 'Not running as Administrator' 'لا يعمل بصلاحيات المسؤول') })
-    $AdminTxt.Foreground = $(if ($IsAdmin) { Br '#4ADE80' } else { Br '#FBBF24' })
+    $AdminTxt.Foreground = $(if ($IsAdmin) { Br '#4ADE80' } else { Br '#FFB020' })
     $SearchHint.Text = T 'Search tools...' 'ابحث عن أداة...'
     $OutTitle.Text = T 'OUTPUT' 'المخرجات'
     $CopyBtn.Content = T 'Copy' 'نسخ'
@@ -2278,6 +2609,10 @@ $script:HomeScript = {
 try {
     $script:Window = [System.Windows.Markup.XamlReader]::Parse($MainXaml)
     $Window = $script:Window
+    $ico = Get-LogoIcon
+    if ($ico) { $Window.Icon = $ico }
+    $logo = Get-LogoImage 128
+    if ($logo) { $Window.FindName('LogoImg').Source = $logo }
     foreach ($name in 'NavPanel', 'LangBtn', 'AdminTxt', 'PageTitle', 'PageSub', 'SearchBox', 'SearchHint', 'ContentScroll', 'ContentPanel',
                       'OutTitle', 'CopyBtn', 'SaveBtn', 'ClearBtn', 'OutBox', 'StopBtn', 'BusyBar', 'StatusTxt') {
         Set-Variable -Name $name -Value $Window.FindName($name) -Scope Script
