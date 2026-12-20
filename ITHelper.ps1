@@ -1,6 +1,6 @@
 ﻿<#
     IT Helper by Techvers v5.0 - GUI Edition
-    PowerShell + WPF. Start it with ITHelper.bat (asks for Administrator rights).
+    PowerShell + WPF. Start it with IT.Helper.exe (asks for Administrator rights).
     -SelfTest builds every page without showing the window or running any tool.
 #>
 param(
@@ -17,7 +17,7 @@ $principal = New-Object Security.Principal.WindowsPrincipal($identity)
 $IsAdmin   = $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 
 if (-not $IsAdmin -and -not $SelfTest) {
-    # ITH_SELF is set when the tool runs from the single ITHelper.bat file
+    # ITH_SELF was set by the old ITHelper.bat launcher; IT.Helper.exe is already elevated by its manifest
     $self = $(if ($env:ITH_SELF) { $env:ITH_SELF } else { $PSCommandPath })
     try {
         if ($self -match '\.(bat|cmd)$') {
