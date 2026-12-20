@@ -1,5 +1,7 @@
-# Keep Windows scripts byte-for-byte as they are (CRLF line endings, BOM),
-# so ITHelper.bat downloaded from GitHub runs in cmd.exe exactly as built.
-*.bat -text
+# Keep Windows scripts byte-for-byte as they are (CRLF line endings, BOM).
 *.ps1 -text
+*.cs  text eol=crlf
+*.exe binary
+*.ico binary
+*.png binary
 *.md  text eol=lf

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Small Windows launcher: IT.Helper.exe with the logo icon.
+       It asks for Administrator rights (app.manifest) and runs ITHelper.ps1, which is embedded inside it. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net462</TargetFramework>
+    <AssemblyName>IT.Helper</AssemblyName>
+    <RootNamespace>ITHelper</RootNamespace>
+    <ApplicationIcon>..\IT.Helper.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>IT Helper by Techvers</Product>
+    <Company>Techvers</Company>
+    <Copyright>Techvers</Copyright>
+    <AssemblyTitle>IT Helper by Techvers</AssemblyTitle>
+    <Version>5.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\ITHelper.ps1" LogicalName="ITHelper.ps1" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

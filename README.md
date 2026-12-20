@@ -1,7 +1,9 @@
+<img src="assets/logo-256.png" width="96" align="right" alt="logo">
+
 # IT Helper by Techvers
 
-**⬇️ [Download IT.Helper.bat (latest version)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)**
-&nbsp;·&nbsp; **⬇️ [تحميل IT.Helper.bat (آخر إصدار)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)**
+**⬇️ [Download IT.Helper.exe (latest version)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.exe)**
+&nbsp;·&nbsp; **⬇️ [تحميل IT.Helper.exe (آخر إصدار)](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.exe)**
 &nbsp;·&nbsp; [All releases / كل الإصدارات](https://github.com/ehabarkan/it-helper/releases)
 
 A helpdesk toolkit for Windows 10 and 11 with a simple graphical interface in **English and Arabic**.
@@ -16,19 +18,19 @@ software installs, security, remote desktop, backups, hardware checks and report
 
 ## Download and run / التحميل والتشغيل
 
-1. Download **[IT.Helper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)** from the latest release (it downloads directly).
+1. Download **[IT.Helper.exe](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.exe)** from the latest release (it downloads directly).
 2. Double-click it and accept the Administrator prompt.
 
 No installation is needed. It works on any Windows 10 / 11 PC, so you can carry it on a USB stick.
 
-1. حمّل الملف **[IT.Helper.bat](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.bat)** من آخر إصدار (ينزل مباشرة).
+1. حمّل الملف **[IT.Helper.exe](https://github.com/ehabarkan/it-helper/releases/latest/download/IT.Helper.exe)** من آخر إصدار (ينزل مباشرة).
 2. افتحه بدبل كليك ووافق على طلب صلاحيات المسؤول.
 
 لا يحتاج تثبيت، ويعمل على أي جهاز ويندوز 10 أو 11، فتستطيع حمله على فلاشة.
 
-> If Windows SmartScreen warns about the file, click **More info > Run anyway**. The file is plain text: you can open it in a text editor to see exactly what it does.
+> The file is not code-signed yet, so Windows SmartScreen may warn about it: click **More info > Run anyway**.
 >
-> إذا ظهر تحذير SmartScreen اضغط **مزيد من المعلومات > التشغيل على أي حال**. الملف نصي، وتستطيع فتحه بمحرر نصوص لترى كل ما يفعله.
+> الملف غير موقّع رقميًا بعد، فقد يظهر تحذير SmartScreen: اضغط **مزيد من المعلومات > التشغيل على أي حال**.
 
 ---
 
@@ -60,25 +62,23 @@ No installation is needed. It works on any Windows 10 / 11 PC, so you can carry 
 
 | File | What it is |
 |---|---|
-| `ITHelper.bat` | The single file to run. A batch launcher with the PowerShell GUI inside it. / الملف الواحد للتشغيل. |
+| `IT.Helper.exe` | The single file to run, with the logo icon. It asks for Administrator rights and runs the GUI, which is inside it. / الملف الواحد للتشغيل بأيقونة اللوكو. |
 | `ITHelper.ps1` | The source code. Edit this one. / الكود المصدري، عدّل هذا الملف. |
-| `Build-SingleFile.ps1` | Rebuilds `ITHelper.bat` from `ITHelper.ps1`. / يعيد بناء `ITHelper.bat` من `ITHelper.ps1`. |
+| `launcher/` | The small C# program that becomes `IT.Helper.exe`. / البرنامج الصغير الذي يصبح `IT.Helper.exe`. |
+| `Build-Exe.ps1` | Rebuilds `IT.Helper.exe` from `ITHelper.ps1` (needs the [.NET SDK](https://dotnet.microsoft.com/download)). / يعيد بناء `IT.Helper.exe`. |
+| `IT.Helper.ico`, `assets/` | The logo and the app icon. / اللوكو وأيقونة البرنامج. |
 
-After changing `ITHelper.ps1`, rebuild the single file:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Build-SingleFile.ps1
-```
-
-Check that every page builds, without opening the window or running any tool:
+After changing `ITHelper.ps1`, rebuild the exe:
 
 ```powershell
-.\ITHelper.bat /selftest
+powershell -ExecutionPolicy Bypass -File .\Build-Exe.ps1
 ```
 
-> Do not edit and save `ITHelper.bat` in Notepad: if a BOM is added at the start, the batch part stops working.
->
-> لا تعدّل `ITHelper.bat` وتحفظه بالـ Notepad: إذا أُضيف BOM في أول الملف يتوقف عن العمل.
+Check that every page builds, without opening the window or running any tool (a box shows the result):
+
+```powershell
+.\IT.Helper.exe /selftest
+```
 
 ---
 
